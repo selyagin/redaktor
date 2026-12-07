@@ -1,0 +1,28 @@
+name: Ошибка
+description: Воспроизводимая проблема без рабочих и персональных данных
+title: '[Ошибка]: '
+body:
+  - type: checkboxes
+    attributes:
+      label: Перед отправкой
+      options:
+        - label: В примере нет секретов, внутренних адресов и чужих данных
+          required: true
+  - type: input
+    attributes:
+      label: Версия редактора, браузер и ОС
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Шаги воспроизведения
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Ожидание и фактический результат
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Синтетический пример и выполненные проверки
